@@ -80,7 +80,7 @@
     "cssnano": "^10.1.1",
     "d3": "^7.9.2",
     "d3-queue": "^3.0.7",
-    "devtools-protocol": "^0.0.1777173",
+    "devtools-protocol": "^0.0.1781925",
     "diff": "^9.0.0",
     "dts-bundle-generator": "^10.0.0",
     "eslint": "^10.17.0",
